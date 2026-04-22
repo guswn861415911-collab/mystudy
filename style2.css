@@ -1,0 +1,34 @@
+@charset "utf-8";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Noto Sans", sans-serif;
+  /* 불의의 사고를 예방을 위해 sans-serif 뒤에 꼭 넣기 */
+  font-size: 18px;
+  color: #121212;
+}
+
+.ffJosefin {
+  font-family: "Josefin Sans", sans-serif;
+  /* 폰트 설정하기 */
+}
+
+.innerwrap {
+  border: 4px solid lightblue;
+  width: 1240px;
+  margin: 0 auto;
+  /* margin에서 0와 auto를 주면 가운데 정렬 */
+  padding: 80px 20px 0;
+}
+
+main h2 {
+  text-align: center;
+  font-size: 60px;
+  letter-spacing: 0.05em;
+  /* letter-spacing : 글자와 글자 사이의 간격,
+  0.05em에서 em은 단위로 현재 폰트 크기에 비례한다.
+  폰트 크기가 커지면 간격도 자동으로 비례해서 늘어난다. 
+  현업에서는 통상적으로 0.04~0.12 사이가 가장 이쁘게 보인다.*/
+  margin-bottom: 80px;
+}

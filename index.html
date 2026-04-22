@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <!doctype html>
 <html lang="ko">
   <head>
@@ -27,16 +26,18 @@
       <article>
         <!-- article : 뉴스 기사, 블로그 게시물을 의미 -->
         <h2>당근 농장의 하루를 소개합니다</h2>
-        <p>
-          <time datetime="2026-04-21T14:56"></time>
-          2026년 4월 21일 오후 14시 56분
+        <p class="postdate">
+          <!-- postdate : 회사에서는 이렇게 이름을 지어주자. -->
+          <time datetime="2026-04-21T14:56">
+            2026년 4월 21일 오후 14시 56분
+          </time>
           <!-- time : time 태그는 글을 등록한 년도 시간 등을 표현, p태그로면 쓰면 안됨, 
            웹 사이트를 불러낼때 자동으로 시간이 바뀌는 게 아님 -->
         </p>
-        <p>
+        <p class="eyecatch">
           <img src="./assets/eyecatch.png" alt="농원에 있는 카피조우 그림" />
-          <!-- section : 집에서 section 태그 넣어보기 -->
         </p>
+        <section>
         <h3>6:00~ 당근 수확과 아침 식사</h3>
         <p>
           아침에는 6시쯤 일어납니다. 언제까지나 이불 속에 파묻혀 있고 싶지만,
@@ -52,9 +53,10 @@
           <img src="./assets/carrots.png" alt="못난이 당근 그림" />
           <figcaption>모양이 못생겨서 내가 먹음!</figcaption>
         </figure>
+        </section>
         <!-- figure : 
          figcaption : 구연 설명 -->
-        <p></p>
+        <p>모양이 못생겨서 내가 먹은 당근</p>
         <h3>8:30~12:30 슈퍼마켓이나 휴게소로 출하</h3>
         <p>
           아침에 캔 당근을 산지 직송 매장으로 운반합니다. 일과 중 가장 힘을 써야
@@ -72,9 +74,10 @@
       </article>
     </main>
    <aside>
-     <nav>
+     <nav class="categoryNav">
       <!-- nav : 페이지를 이동하는 버튼을 묶는 영역, 메뉴 모아놓는 태그 -->
       <!-- nav 메뉴 제목까지 묶어주기 -->
+       <!-- nav class : 각각따로 움직이게 해준다. class에서 ""안에는 이름을 넣어준다. -->
       <h2>Category</h2>
       <ul>
         <li><a href="#">농가의 일상(4)</a></li>
@@ -83,7 +86,7 @@
         <li><a href="#">농장 경영(2)</a></li>
       </ul>
     </nav>
-    <nav>
+    <nav class="recentNav">
       <h2>Recent Articles</h2>
       <ul>
         <li><a href="#">온실 재배 주의할 점 TOP10</a></li>
@@ -99,17 +102,19 @@
       </ul>
     </nav>
     <p>
-   </aside>
-  </div>
-      <a href="#"
+            <a href="#"
         ><img src="./assets/side_banner.png" alt="온라인 샵 배너"
       /></a>
+   </aside>
+  </div>
     </p>
     <footer>
       <!-- footer : 웹페이지의 바닥부분을 의미 -->
       <p><small>© 3023 FARM CAPYZOU</small></p>
       <!-- small : 아래 회사 정보는 small 태그를 사용하지 않으면 규칙 위반 -->
     </footer>
+    <!-- footer : 페이지가 전환되도 떠야하고 회사정보는 법적으로 있어야함.
+     (회원가입(회원정보 입력) 안하고 구경만 하는 사이트는 상관 없음)-->
   </body>
 </html>
 <!-- 웹 만들때 웹 표준(html표준, css표준) 확인 필수 -->
@@ -118,16 +123,6 @@
 <!-- div와 span은 의미는 없지만 구역을 나눠야 한다면 사용한다.
      단순히 칸막이 공사를 위한 태그 -->
      <!-- div : 넓히는 태그 / span : 칸을 내는 태그 -->
-=======
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  <p>집에서 만듬</p>
+
 </body>
 </html>
->>>>>>> 620151139f99a60a6f22f985b67c7c4773e94081
