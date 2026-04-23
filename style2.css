@@ -1,27 +1,27 @@
 @charset "utf-8";
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
-
 body {
-  font-family: "Noto Sans", sans-serif;
+  font-family: "Noto Serif KR", serif;
   /* 불의의 사고를 예방을 위해 sans-serif 뒤에 꼭 넣기 */
   font-size: 18px;
   color: #121212;
 }
-
+a {
+  text-decoration: none;
+  /* text-decoration: none; : 밑줄 제거,
+  밑줄은 a 때문에 생기기 때문에 a에서 해결 */
+  /* a태그에 list-style: none;주면 a때문에 점이 나오는게 아니기 때문에 ul에 넣어준다. */
+}
 .ffJosefin {
   font-family: "Josefin Sans", sans-serif;
   /* 폰트 설정하기 */
 }
-
-.innerwrap {
-  border: 4px solid lightblue;
+.innerWrap {
+  /* border: 4px solid lightblue; ->선 지운것 */
   width: 1240px;
   margin: 0 auto;
   /* margin에서 0와 auto를 주면 가운데 정렬 */
   padding: 80px 20px 0;
 }
-
 main h2 {
   text-align: center;
   font-size: 60px;
@@ -32,3 +32,255 @@ main h2 {
   현업에서는 통상적으로 0.04~0.12 사이가 가장 이쁘게 보인다.*/
   margin-bottom: 80px;
 }
+header {
+  background: url(./assets/images/hero.jpg) no-repeat right center/cover;
+  /* no-repeat : 이미지를 반복하지 않겠다는 의미.
+  cover : 현재 웹 브라우저에 있는 이미지를 웹 브라우저에 맞는 사이즈로
+  맞추라는 의미로 이미지의 비율에 따라 될때가 있고 안될때가 있다. */
+}
+header .innerWrap {
+  /* header .innerWrap : 자식 */
+  height: 720px;
+  position: relative;
+  /* position: relative; : 원래 자리 그대로 있음 (공간 유지) */
+}
+header h1 {
+  padding-top: 120px;
+}
+header .scroll {
+  /* header .scroll : 아버지 */
+  position: absolute;
+  /* position: absolute; : 원래 자리에서 빠져나감 */
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+}
+header .scroll img {
+  margin-top: 8px;
+}
+header nav {
+  position: fixed;
+  /* position: fixed; : 원하는 위치에 고정한다는 의미. */
+  top: 0;
+  left: 0;
+  /* position: fixed;로 고정하고 top(위쪽)으로 올리고,
+  left(왼쪽)으로 옮겨준다. */
+  width: 100%;
+  /* width: 100%; : 너비 100% 주기 */
+  /* position에서 absolute(원래 자리에서 빠져나감)와
+  fixed(원하는 위치에 고정)는 block의 성격을 잃어버린다. */
+  z-index: 100;
+}
+header nav ul {
+  display: flex;
+  /* display: flex; : 자식에게 자유를 준다. */
+  justify-content: space-around;
+  /* justify-content: space-around; : 양쪽에 같은 여백을 주는 정렬 방식,
+  main과 메뉴 사이를 띄워줌. */
+  width: 1240px;
+  /* margin: 0 auto; : margin 0과 auto를 주면 항상 가운데 정렬 */
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+header nav ul li a:hover {
+  /* :hover : 마우스가 올라가면 효과 생기는 것
+  a에게 주어야 하기 때문에 li뒤에 a를 붙여준다.*/
+  text-decoration: underline;
+}
+.msgSec {
+  background-color: #fbfaf7;
+}
+.msgSec p {
+  text-align: center;
+  /* text-align: center; : 텍스트 가운데 정렬 */
+  line-height: 1.75;
+  /* 웹 브라우저 기본 글자 크기는 16px, 16px의 1.75배라는 의미 */
+  margin-bottom: 40px;
+}
+.msgSec p.illust {
+  /* p.illust : P가 가진것 중에 class를 걸면 안되기 때문에
+  img에 class를 걸어준 것.
+  .(마침표)는 [A.B]로 쓸 수 있고 A안에 B라는 의미,
+  A가 가지고 있는 것 중에서 B다. B의 의미는 이미 만들어져 있다.
+  A가 아빠고 B가 자식이면 아빠가 가진것 중에 무엇이라는 의미.
+  입력할 땐 마침표 앞엔 띄어쓰기 하지 않는다.
+  ex- A .B는 잘못된 입력 A.B가 맞는 입력
+  
+  ** .msgSec > p >.illust로 쓰지 않고 .msgSec p.illust로 쓰는 이유는
+  <div class="msgSec">
+  <p>
+    <span class="illust">적용됨</span>
+  </p>
+</div>
+
+
+<div class="msgSec">
+  <div>
+    <p>
+      <span class="illust">❌ 적용 안 됨</span>
+    </p>
+  </div>
+</div>
+.msgSec > p 조건이 깨짐
+(중간에 <div>가 끼어 있음)*/
+  margin-top: 80px;
+  margin-bottom: 0;
+  position: relative;
+}
+.msgSec p.illust::before {
+  content: url(./assets/images/deco_left.png);
+  position: absolute;
+  left: 320px;
+  bottom: -30px;
+}
+.msgSec p.illust::after {
+  content: url(./assets/images/deco_right.png);
+  position: absolute;
+  right: 320px;
+  bottom: -30px;
+}
+.dateSec {
+  background-color: #ffffff;
+  padding-bottom: 120px;
+}
+
+/* 여기서부터 다시 진도나감 */
+
+.dateSec .layoutWrap {
+  display: flex;
+}
+.dateSec .layoutWrap > p {
+  flex-basis: 735px;
+}
+.dateSec .layoutWrap > div {
+  flex-basis: 465px;
+  padding-top: 100px;
+}
+
+.dateSec .dateDetailSec {
+  font-size: 72px;
+  margin: 0 0 170px -100px;
+  background-color: #ffffff;
+  padding: 40px 64px;
+  line-height: 1.2;
+}
+
+.word1 {
+  font-size: 50px;
+}
+.word2 {
+  font-size: 40px;
+}
+.word3 {
+  font-size: 60px;
+}
+/* ㄴ> 날짜 부분에 글자 사이즈를 각각 세팅해줌 */
+
+.accessSec {
+  margin-left: 48px;
+}
+
+.accessSec h3 {
+  color: #cfafa3;
+  font-size: 55px;
+  letter-spacing: 0.05em;
+  /* 0.05로 적혔지만 .05도 같은 표현 */
+  margin-bottom: 8px;
+}
+/* ㄴ>.accessSec h3 부분에 글자에 디자인을 해줌 */
+
+.formSec {
+  background-color: #efe8d9;
+  padding-bottom: 60px;
+  /* 하단에 색상을 전체를 칠해줌 */
+}
+
+form {
+  width: 600px;
+  margin: 0 auto;
+  /* margin: 0 auto; : 가운데 정렬 */
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  /* 같은 종류이기때문에 한번에 묶어준 것 */
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  width: 100%;
+  margin-top: 5px;
+  padding: 4px 8px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  vertical-align: baseline;
+  /* 체크박스와 텍스트와의 라인을 맞춰줌,
+  티가 안날땐 폰트를 바꿔보기 */
+}
+
+.attendRadio {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.attendRadio label {
+  margin: 0 20px;
+  font-size: 24px;
+}
+.allergyCheck label {
+  margin-right: 24px;
+}
+
+select {
+  background: url(./assets/images/arrow.png) no-repeat 98% 50%/17px 10px;
+  /* 이미지 / 반복 / 위치 (x y) / 크기 
+  “arrow.png 이미지를 반복 없이,
+오른쪽 끝(98%) + 세로 중앙(50%)에 배치하고,
+크기는 17x10px로 표시한다” */
+}
+
+.submitBtn {
+  text-align: center;
+}
+
+input[type="submit"] {
+  background-color: #121212;
+  color: #ffffff;
+  padding: 18px 80px;
+}
+
+textarea {
+  margin-bottom: 10px;
+  /* .submitBtn에 margin-top을 줘도 send버튼이 내려가고,
+  textarea에 margin-bottom을 줘도 가능하다. 정답은 없음. */
+}
+
+.dateSec {
+  margin-bottom: 480px;
+}
+
+.dateSec::after {
+  content: "";
+  /* content는 before과 after에서는 필수,
+   content 사이에 ""를 쓰면 무언가를 보여준다는 의미.
+   그렇지만 ""를 붙여서 쓰고 아무것도 안쓰면 없다라는 뜻.
+   보여주려는건bg.jpg이다.*/
+  position: fixed;
+  /* position: fixed; : 원하는 위치에 고정한다는 의미. */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  /* width와 height가 0이라는건 배경을 꽉 채운다는 의미. */
+  background: url(./assets/images/bg.jpg) no-repeat center/cover;
+  z-index: -1;
+  /* 이미지를 가장 바닥에 둔다는 의미.
+  이미지를 바닥에서 움직이지 않게 함. */
+}
+/* ㄴ> 패럴릭스 기법 */
